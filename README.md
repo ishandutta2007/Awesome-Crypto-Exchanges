@@ -43,7 +43,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ### 🚀 Advanced & Specialized Platforms
 
-**Other notable mentions**: Bybit, KuCoin, and various DEX aggregators.
+**Other notable mentions**: Bybit, KuCoin, [Swap.bz](https://swap.bz/) (instant no-KYC swaps), and various DEX aggregators.
 
 ## 💻 Open-Source GitHub Projects
 
